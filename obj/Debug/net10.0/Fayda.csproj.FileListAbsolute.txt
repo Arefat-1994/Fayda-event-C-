@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\EDP\Fayda\bin\Debug\net10.0\Fayda.exe
+C:\Users\User\Desktop\EDP\Fayda\bin\Debug\net10.0\Fayda.deps.json
+C:\Users\User\Desktop\EDP\Fayda\bin\Debug\net10.0\Fayda.runtimeconfig.json
+C:\Users\User\Desktop\EDP\Fayda\bin\Debug\net10.0\Fayda.dll
+C:\Users\User\Desktop\EDP\Fayda\bin\Debug\net10.0\Fayda.pdb
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\Fayda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\Fayda.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\Fayda.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\Fayda.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\Fayda.dll
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\refint\Fayda.dll
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\Fayda.pdb
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\Fayda.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\Fayda\obj\Debug\net10.0\ref\Fayda.dll
